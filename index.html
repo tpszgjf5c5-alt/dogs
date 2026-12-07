@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>汪星分类图鉴</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🐶 汪星分类图鉴</h1>
+  <p class="tagline">按用途 · 体型 · 性格，找到最适合你的毛孩子</p>
+  <div class="toolbar">
+    <input id="q" placeholder="搜索品种 / 性格 / 关键字…">
+    <select id="size">
+      <option value="">全部体型</option>
+      <option>小型</option><option>中型</option><option>大型</option>
+    </select>
+  </div>
+  <nav id="tabs"></nav>
+</header>
+
+<main id="list"></main>
+
+<footer>© 2026 汪星图鉴 · 本页数据仅供参考，领养代替购买 🐾</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
