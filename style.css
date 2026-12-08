@@ -112,16 +112,24 @@ footer {
   color: #a08a78; background: rgba(255,255,255,.4);
 }
 
-/* 两侧动图：固定在视口两侧，窄屏隐藏 */
+/* 标题栏两侧动图：嵌在 header 内，窄屏(<1100px)隐藏 */
+header { position: relative; }
 .side-ad {
-  position: fixed; top: 50%; transform: translateY(-50%);
-  width: 180px; z-index: 5;
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 140px; z-index: 2;
   border-radius: 12px; overflow: hidden;
-  box-shadow: 0 6px 18px rgba(0,0,0,.18);
+  box-shadow: 0 4px 14px rgba(0,0,0,.25);
+  border: 2px solid rgba(255,255,255,.8);
   transition: transform .2s;
 }
-.side-ad:hover { transform: translateY(-50%) scale(1.04); }
+.side-ad:hover { transform: translateY(-50%) scale(1.05); }
 .side-ad img { display: block; width: 100%; height: auto; }
-.side-ad.left  { left: 12px; }
-.side-ad.right { right: 12px; }
-@media (max-width: 1500px) { .side-ad { display: none; } }
+.side-ad.left  { left: 24px; }
+.side-ad.right { right: 24px; }
+@media (max-width: 1100px) { .side-ad { display: none; } }
+/* 宽屏(>=1500px)：动图固定在整个页面两侧，滚动时不动 */
+@media (min-width: 1500px) {
+  .side-ad { position: fixed; width: 180px; border: none; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+  .side-ad.left  { left: 12px; }
+  .side-ad.right { right: 12px; }
+}
