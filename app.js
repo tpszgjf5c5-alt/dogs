@@ -82,6 +82,8 @@ function initModal() {
   };
 }
 
+document.getElementById('ad-left').href = AD_LINK;
+document.getElementById('ad-right').href = AD_LINK;
 document.getElementById('q').oninput = renderList;
 document.getElementById('size').onchange = renderList;
 initModal();

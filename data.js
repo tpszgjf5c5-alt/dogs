@@ -1,3 +1,6 @@
+// 两侧动图的跳转地址，以后只改这里
+const AD_LINK = 'https://www.baidu.com';
+
 // 宠物狗分类数据
 const CATEGORIES = [
   { key: 'all',       name: '全部',   icon: '🐾' },
