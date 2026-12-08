@@ -126,7 +126,11 @@ header { position: relative; }
 .side-ad img { display: block; width: 100%; height: auto; }
 .side-ad.left  { left: 24px; }
 .side-ad.right { right: 24px; }
-@media (max-width: 1100px) { .side-ad { display: none; } }
+@media (max-width: 1100px) {
+  /* 窄屏(<1100px)：动图放在内容最下面，居中显示 */
+  .side-ad { position: static; transform: none; display: block; width: 140px; margin: 14px auto 0; border: none; }
+  .side-ad:hover { transform: scale(1.04); }
+}
 /* 宽屏(>=1500px)：动图固定在整个页面两侧，滚动时不动 */
 @media (min-width: 1500px) {
   .side-ad { position: fixed; width: 180px; border: none; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
